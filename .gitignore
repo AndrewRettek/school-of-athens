@@ -1,0 +1,44 @@
+# Claude Code project state (personal)
+.claude/
+settings.local.json
+
+# Ren'Py compiled / cache / saves
+*.rpyc
+*.rpymc
+*.rpyb
+game/cache/
+game/saves/
+errors.txt
+trace.txt
+traceback.txt
+
+# Logs
+*.log
+log.txt
+
+# Generated/downloaded assets (regenerate locally)
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# Secrets / env
+.env
+.env.local
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
